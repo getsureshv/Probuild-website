@@ -147,4 +147,251 @@
   .facts li{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid var(--line);font-size:14.5px}
   .facts li:last-child{border-bottom:0}
   .facts li span{color:var(--muted)}
-  .facts li b{text-align:right;font-weight:
+  .facts li b{text-align:right;font-weight:700}
+  .facts a{color:var(--accent-dark);text-decoration:none;font-weight:700}
+  .checklist{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+  .checklist li{display:flex;gap:10px;font-size:15px;line-height:1.5;color:var(--ink-2)}
+  .checklist li::before{content:"✓";width:24px;height:24px;flex:0 0 auto;border-radius:50%;background:var(--accent-soft);color:var(--accent-dark);display:grid;place-items:center;font-size:13px;font-weight:900;margin-top:1px}
+
+  /* README */
+  .readme-sec{background:var(--navy);color:#eef2f5;margin-top:12px}
+  .readme-sec .kicker{color:#ffb59a}
+  .readme-sec .section-head p{color:#aebbc7}
+  .readme-box{background:#0a1016;border:1px solid #26313d;border-radius:16px;overflow:hidden}
+  .readme-toolbar{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:12px 14px;border-bottom:1px solid #26313d;flex-wrap:wrap}
+  .readme-toolbar span{font-family:"IBM Plex Mono",monospace;font-size:13px;color:#9fb0be}
+  .readme-actions{display:flex;gap:8px;flex-wrap:wrap}
+  .btn-small{min-height:40px;padding:8px 14px;font-size:14px;border-radius:999px}
+  .btn-ghost-dark{background:transparent;color:#fff;border-color:#3a4a5a}
+  .btn-white{background:#fff;color:#0c1116;border-color:#fff}
+  pre{margin:0;padding:18px;overflow:auto;max-height:560px;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:13px;line-height:1.65;color:#dbe6ee;white-space:pre-wrap;word-break:break-word}
+  .copied{font-size:13px;color:#7ee2a8;font-weight:700;display:none}
+  .copied.show{display:inline}
+
+  footer{padding:28px 0 36px;border-top:1px solid var(--line)}
+  .foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+  .foot strong{color:var(--ink)}
+  @media print{
+    .topbar,.hero-actions,.readme-actions{display:none!important}
+    body{background:#fff;color:#000}
+    section{padding:24px 0}
+    .dbm-card,.readme-sec{background:#fff;color:#000;border:1px solid #ddd}
+    pre{max-height:none;color:#000}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#top" aria-label="ProBuild AI Technologies">
+      <span class="mark"><span>PB</span></span>
+      <span class="brand-text"><strong>ProBuild AI Technologies</strong><small>ProBuildAItech.com</small></span>
+    </a>
+    <nav class="nav" aria-label="Page">
+      <a href="#what">What we do</a>
+      <a href="#dbm">DBM Platform</a>
+      <a href="#company">Company</a>
+      <a href="#readme" class="cta">Get README ↓</a>
+    </nav>
+  </div>
+</header>
+<main id="top">
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i></i> Texas LLC · Est. Nov 17, 2026</span>
+        <h1>Intelligent platforms for the <em>built world.</em></h1>
+        <p class="lead"><strong>ProBuild AI Technologies LLC</strong> researches, designs, develops, tests, and commercializes software, hardware, and digital platforms — starting with <strong>DBM</strong>, a three-sided platform that connects professionals, suppliers, and homeowners in one workflow.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://dbmplatform.com" target="_blank" rel="noopener">Visit DBM Platform ↗</a>
+          <a class="btn" href="#readme">Copy README for GitHub</a>
+          <a class="btn btn-dark" href="#company">Company facts</a>
+        </div>
+        <div class="hero-meta">
+          <div><b>DBM Platform</b><span>Flagship product — live</span></div>
+          <div><b>Texas, USA</b><span>Coppell / Houston</span></div>
+          <div><b>Software + Hardware</b><span>Digital platforms</span></div>
+        </div>
+      </div>
+
+      <aside class="dbm-card" id="dbm" aria-label="DBM Platform">
+        <h3>Flagship Product</h3>
+        <h2>DBM Platform</h2>
+        <p>One platform, three sides of every project — so jobs, materials, and communication stop living in separate apps, calls, and spreadsheets.</p>
+        <div class="dbm-nodes">
+          <div class="node"><b>Professionals</b><span>Find work, manage jobs, and get discovered by homeowners.</span></div>
+          <div class="node"><b>Suppliers</b><span>Reach pros and projects with the right materials at the right time.</span></div>
+          <div class="node"><b>Homeowners</b><span>Hire trusted pros, track projects, and source with confidence.</span></div>
+        </div>
+        <span class="dbm-badge">Live at dbmplatform.com</span><br>
+        <a class="dbm-link" href="https://dbmplatform.com" target="_blank" rel="noopener">dbmplatform.com ↗</a>
+      </aside>
+    </div>
+  </div>
+
+  <!-- STATS -->
+  <div class="stats">
+    <div class="wrap stats-in">
+      <div class="stat"><b>Nov 17, 2026</b><span>Formed in Texas — File #6000071230</span></div>
+      <div class="stat"><b>3-sided</b><span>Marketplace model: pros, suppliers, homeowners</span></div>
+      <div class="stat"><b>2 members</b><span>Suresh Veerabhadraiah &amp; Kiran Kumar Pattur</span></div>
+      <div class="stat"><b>1 flagship</b><span>DBM Platform — live at dbmplatform.com</span></div>
+    </div>
+  </div>
+
+  <!-- WHAT WE DO -->
+  <section id="what">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker">What we do</div>
+          <h2>From idea to platform in market</h2>
+          <p>Our charter is deliberately broad — research through commercialization — so we can build the product, not just advise on it.</p>
+        </div>
+      </div>
+      <div class="cap-list">
+        <article class="cap"><div class="cap-num">01</div><h3>AI-powered platforms</h3><p>Marketplaces and workflow platforms where AI reduces friction — matching, discovery, quoting, scheduling, and follow-through — rather than adding another dashboard to check.</p></article>
+        <article class="cap"><div class="cap-num">02</div><h3>Software &amp; digital products</h3><p>Design, development, and testing of web and mobile platforms, built for real users in construction, home services, and adjacent trades.</p></article>
+        <article class="cap"><div class="cap-num">03</div><h3>Hardware-connected solutions</h3><p>Software that connects to the physical world — devices, job sites, and field operations — where a purely digital product isn’t enough.</p></article>
+        <article class="cap"><div class="cap-num">04</div><h3>Commercialization</h3><p>Go-to-market, partnerships, and product operations to take a working platform to paying customers and sustained growth.</p></article>
+      </div>
+
+      <div style="height:22px"></div>
+      <div class="process" aria-label="How we work">
+        <div class="step"><small>STEP 01</small><b>Research</b><p>Talk to pros, suppliers, and homeowners. Find the real bottleneck.</p></div>
+        <div class="step"><small>STEP 02</small><b>Design</b><p>Prototype the workflow end-to-end before building at scale.</p></div>
+        <div class="step"><small>STEP 03</small><b>Develop</b><p>Build the platform — software, integrations, and hardware where needed.</p></div>
+        <div class="step"><small>STEP 04</small><b>Test</b><p>Pilot with real projects and iterate on what actually breaks.</p></div>
+        <div class="step"><small>STEP 05</small><b>Commercialize</b><p>Launch, onboard partners, and grow the marketplace.</p></div>
+      </div>
+    </div>
+  </section>
+    <!-- COMPANY -->
+  <section id="company" style="padding-top:8px">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker">Company snapshot</div>
+          <h2>ProBuild at a glance</h2>
+          <p>Public facts from the Texas formation. Full EIN and street addresses stay in the filed documents — they are not published here.</p>
+        </div>
+      </div>
+      <div class="two-col">
+        <div class="panel">
+          <h3>Registration &amp; identity</h3>
+          <ul class="facts">
+            <li><span>Legal name</span><b>ProBuild AI Technologies LLC</b></li>
+            <li><span>Entity type</span><b>Texas Limited Liability Company</b></li>
+            <li><span>Formed</span><b>November 17, 2026</b></li>
+            <li><span>Texas file no.</span><b>6000071230</b></li>
+            <li><span>EIN</span><b>Assigned Nov 24, 2026</b></li>
+            <li><span>Domain</span><b><a href="#top">probuildaitech.com</a></b></li>
+            <li><span>Flagship</span><b><a href="https://dbmplatform.com" target="_blank" rel="noopener">dbmplatform.com ↗</a></b></li>
+            <li><span>Purpose</span><b style="max-width:55%">Research, design, develop, test, market &amp; commercialize software / hardware / digital platforms</b></li>
+          </ul>
+        </div>
+        <div class="panel alt">
+          <h3>Members &amp; focus</h3>
+          <ul class="facts">
+            <li><span>Member</span><b>Suresh Veerabhadraiah — Coppell, TX</b></li>
+            <li><span>Member</span><b>Kiran Kumar Pattur — Houston, TX</b></li>
+            <li><span>Structure</span><b>Multi-member LLC (partnership taxation)</b></li>
+            <li><span>Next tax deadline</span><b>Form 1065 — Mar 15, 2027</b></li>
+          </ul>
+          <div style="height:14px"></div>
+          <ul class="checklist">
+            <li>Flagship DBM Platform is live and is the current product focus</li>
+            <li>Built for the built world — construction &amp; home services first</li>
+            <li>Sister company: Cogniva Partners LLC (consulting &amp; advisory)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- README -->
+  <section class="readme-sec" id="readme">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker">For your Git repo</div>
+          <h2 style="color:#fff">README.md — ready to paste</h2>
+          <p>Create the repo, add a file named <span style="font-family:'IBM Plex Mono',monospace;color:#fff">README.md</span>, and paste this in. Or use Copy / Download below.</p>
+        </div>
+      </div>
+
+      <div class="readme-box">
+        <div class="readme-toolbar">
+          <span>README.md · Markdown</span>
+          <div class="readme-actions">
+            <span class="copied" id="copiedMsg">Copied ✓</span>
+            <button class="btn btn-small btn-white" id="copyBtn" type="button">Copy README</button>
+            <button class="btn btn-small btn-ghost-dark" id="downloadBtn" type="button">Download .md</button>
+          </div>
+        </div>
+        <pre id="readmeText"># ProBuild AI Technologies LLC
+
+&gt; Intelligent platforms for the built world.
+
+ProBuild AI Technologies LLC is a Texas limited liability company that
+researches, designs, develops, tests, markets, and commercializes
+software, hardware, and digital platforms.
+
+Our flagship product is the **DBM Platform** — a three-sided platform
+connecting professionals, suppliers, and homeowners in one workflow.
+
+---
+
+## Flagship Product — DBM Platform
+
+**Live at:** https://dbmplatform.com
+
+DBM brings the three sides of every home / construction project together:
+
+- **Professionals** — find work, manage jobs, and get discovered
+- **Suppliers** — reach professionals and projects with the right materials
+- **Homeowners** — hire trusted professionals, track projects, and source with confidence
+
+## What We Do
+
+- **AI-powered platforms** — matching, discovery, quoting, scheduling, and workflow automation
+- **Software &amp; digital products** — web and mobile platforms for construction and home services
+- **Hardware-connected solutions** — software that connects to devices, job sites, and field operations
+- **Commercialization** — go-to-market, partnerships, and product operations
+
+## How We Work
+
+1. **Research** — find the real bottleneck with pros, suppliers, and homeowners
+2. **Design** — prototype the workflow end-to-end
+3. **Develop** — build the platform, integrations, and hardware where needed
+4. **Test** — pilot with real projects and iterate
+5. **Commercialize** — launch, onboard partners, and grow
+
+## Company
+
+| Item | Detail |
+|---|---|
+| Legal name | ProBuild AI Technologies LLC |
+| Entity type | Texas Limited Liability Company |
+| Formed | November 17, 2026 |
+| Texas file no. | 6000071230 |
+| Members | Suresh Veerabhadraiah (Coppell, TX) · Kiran Kumar Pattur (Houston, TX) |
+| Website | probuildaitech.com |
+| Flagship product | [dbmplatform.com](https://dbmplatform.com) |
+| Sister company | Cogniva Partners LLC — technology consulting &amp; advisory |
+
+## Repository Structure (suggested)
+
+## Getting Started
+
+```bash
+# Clone the repository
+git clone &lt;your-repo-url&gt;
+cd probuild-website
+
+# Add this README, then make your first commit
+git add README.md
+git commit -m "Initial README for ProBuild AI Technologies"
+git push
